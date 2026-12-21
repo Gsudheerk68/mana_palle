@@ -164,21 +164,21 @@ npm run build
 npm run preview
 ```
 ##screenshots
-![customer_cart](docs/screenshots/cart.png)
+![login_page](docs/screenshots/login_page.png)
+
+![stores](docs/screenshots/stores.png)
 
 ![customer_products](docs/screenshots/customer_products.png)
 
-![login_page](docs/screenshots/login_page.png)
+![customer_cart](docs/screenshots/cart.png)
 
 ![my_orders](docs/screenshots/myorders.png)
 
 ![store_dashboard](docs/screenshots/store_dashboard.png)
 
-![store_products](docs/screenshots/store_products.png)
-
-![stores](docs/screenshots/stores.png)
-
 ![store_profile](docs/screenshots/store_profile.png)
+
+![store_products](docs/screenshots/store_products.png)
 
 ![stores_incomingorders](docs/screenshots/stores_incomingOrders.png)
 
