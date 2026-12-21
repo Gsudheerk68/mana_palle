@@ -31,7 +31,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="container navbar-inner">
-        <Link to="/" className="brand">🛒 Village Grocery</Link>
+        <Link to="/" className="brand">🛒 మన పల్లె మార్ట్ </Link>
 
         <nav className="nav-links">
           {(!user || user.role === "customer") && <NavLink to="/stores">Stores</NavLink>}
