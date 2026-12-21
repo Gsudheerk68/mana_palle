@@ -1,6 +1,6 @@
-# Village Mart
+# Mana Palle Mart
 
-Village Mart is a full-stack grocery ordering application that connects customers with nearby village and town grocery stores. Customers can discover stores, browse products, add items to a cart, place cash-on-delivery orders, and track order progress. Store owners can manage their store profile and catalogue, receive customer orders, and update each order as it is processed.
+Mana Palle  Mart is a full-stack grocery ordering application that connects customers with nearby village and town grocery stores. Customers can discover stores, browse products, add items to a cart, place cash-on-delivery orders, and track order progress. Store owners can manage their store profile and catalogue, receive customer orders, and update each order as it is processed.
 
 The application is designed around two roles: **customer** and **store owner**.
 
@@ -37,7 +37,6 @@ The application is designed around two roles: **customer** and **store owner**.
 ## Technologies used
 
 | Layer | Technologies |
-|---|---|
 | Frontend | React 18, Vite, React Router, Axios, React Hot Toast, HTML, CSS, JavaScript |
 | Backend | Node.js, Express.js |
 | Database / ODM | MongoDB, Mongoose |
@@ -49,7 +48,7 @@ The application is designed around two roles: **customer** and **store owner**.
 Village Mart uses a client-server architecture. The React single-page application communicates with the Express REST API over HTTP. The API validates requests, applies authentication and role checks, runs business logic in controllers, and reads/writes MongoDB documents through Mongoose models.
 
 ```text
-village-groceries/
+mana_palle/
 ├── client/
 │   └── src/
 │       ├── components/       # StoreCard, ProductCard, StatCard, forms, modals, badges
@@ -164,6 +163,24 @@ cd client
 npm run build
 npm run preview
 ```
+##screenshots
+![customer_cart](docs/screenshots/cart.png)
+
+![customer_products](docs/screenshots/customer_products.png)
+
+![login_page](docs/screenshots/login_page.png)
+
+![my_orders](docs/screenshots/myorders.png)
+
+![store_dashboard](docs/screenshots/store_dashboard.png)
+
+![store_products](docs/screenshots/store_products.png)
+
+![stores](docs/screenshots/stores.png)
+
+![store_profile](docs/screenshots/store_profile.png)
+
+![stores_incomingorders](docs/screenshots/stores_incomingOrders.png)
 
 
 
