@@ -169,7 +169,7 @@ cd client
 npm run build
 npm run preview
 ```
-##screenshots
+## screenshots
 ![login_page](docs/screenshots/login_page.png)
 
 ![stores](docs/screenshots/stores.png)
