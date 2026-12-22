@@ -12,7 +12,7 @@ export default function StoreCard({ store }) {
       {store.description && <p className="muted store-desc">{store.description}</p>}
       <p className="store-meta">📍 {store.village}</p>
       <p className="muted store-meta">{store.address}</p>
-      {store.phone && <p className="muted store-meta">📞 {store.phone}</p>}
+      
     </Link>
   );
 }
