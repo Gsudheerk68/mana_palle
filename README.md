@@ -4,6 +4,12 @@ Mana Palle  Mart is a full-stack grocery ordering application that connects cust
 
 The application is designed around two roles: **customer** and **store owner**.
 
+live application demonstration link: https://manapallemart.netlify.app
+
+##Deployement:
+    Frontend:Netlify
+    Backend:Render
+
 ## Features and functionality
 
 ### Customer
