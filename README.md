@@ -6,7 +6,7 @@ The application is designed around two roles: **customer** and **store owner**.
 
 live application demonstration link: https://manapallemart.netlify.app
 
-##Deployement:
+## Deployement:
     Frontend:Netlify
     Backend:Render
 
