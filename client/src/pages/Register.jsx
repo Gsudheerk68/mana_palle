@@ -14,7 +14,9 @@ export default function Register() {
   const { register } = useAuth();
   const navigate = useNavigate();
 
-  const [role, setRole] = useState("customer");
+  const [role, setRole] = useState(() =>
+    new URLSearchParams(window.location.search).get("role") === "store" ? "store" : "customer"
+  );
   const [form, setForm] = useState(initialForm);
   const [error, setError] = useState("");
   const [submitting, setSubmitting] = useState(false);

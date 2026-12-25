@@ -14,6 +14,7 @@ import StoreProfile from "./pages/store/StoreProfile";
 import Products from "./pages/store/Products";
 import StoreOrders from "./pages/store/StoreOrders";
 import NotFound from "./pages/NotFound";
+import Landing from "./pages/Landing";
 
 const homePathFor = (user) => (user?.role === "store" ? "/store/dashboard" : "/stores");
 
@@ -95,7 +96,7 @@ function GuestRoute({ children }) {
 function HomeRedirect() {
   const { user, loading } = useAuth();
   if (loading) return <div className="center-screen">Loading...</div>;
-  return <Navigate to={homePathFor(user)} replace />;
+  return user ? <Navigate to={homePathFor(user)} replace /> : <Landing />;
 }
 
 export default function App() {

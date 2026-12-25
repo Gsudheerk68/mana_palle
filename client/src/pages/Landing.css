@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@500;700;800&display=swap");
+
+.lp h1, .lp h2, .lp-telugu { font-family: "Baloo Tammudu 2", system-ui, sans-serif; line-height: 1.2; }
+.lp-hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
+.lp-telugu { color: var(--green-700); font-size: 1.5rem; font-weight: 700; }
+.lp h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; margin: 8px 0 16px; }
+.lp-lead { font-size: 1.15rem; max-width: 46ch; }
+.lp-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+
+.lp-slip { background: #fffdf6; border: 2px dashed #b9a878; border-radius: 4px; padding: 28px; }
+.lp-slip h2 { margin-bottom: 20px; }
+.lp-slip ol { list-style: none; }
+.lp-slip li { position: relative; padding: 0 0 22px 34px; display: flex; flex-direction: column; }
+.lp-slip li::before { content: ""; position: absolute; left: 0; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--green-700); }
+.lp-slip li:not(:last-child)::after { content: ""; position: absolute; left: 8px; top: 21px; bottom: -3px; width: 2px; background: var(--green-700); }
+.lp-slip li:last-child { padding-bottom: 0; }
+
+.lp-band { background: #1f4d25; color: #fff; padding: 56px 0; }
+.lp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.lp-two > div { display: flex; flex-direction: column; align-items: flex-start; }
+.lp-two h2 { font-size: 1.8rem; margin-bottom: 12px; }
+.lp-two ul { padding-left: 20px; margin-bottom: 24px; flex: 1; }
+.lp-two li { margin-bottom: 10px; }
+.lp-band .btn-primary { background: #f2b705; color: #1f2933; }
+
+.lp-foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 24px; padding-bottom: 24px; }
+.lp a:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+
+@media (max-width: 760px) {
+  .lp-hero, .lp-two { grid-template-columns: 1fr; }
+  .lp-hero { padding-top: 32px; padding-bottom: 40px; }
+}
