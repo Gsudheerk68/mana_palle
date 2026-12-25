@@ -1,8 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@500;700;800&display=swap");
+
 .hiall{color:#F4ECD8}
 
 .lp h1, .lp h2, .lp-telugu { font-family: "Baloo Tammudu 2", system-ui, sans-serif; line-height: 1.2; }
-.lp-hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
+.lp-hero { display: grid; grid-template-columns: 1fr; gap: 48px; align-items: center; padding-top: 32px; padding-bottom: 40px; }
 .lp .lp-telugu { color: var(--green-700); font-size: 1.5rem; font-weight: 700; line-height: 1.8; padding-top: 4px; }
 .lp h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; margin: 8px 0 16px; }
 .lp-lead { font-size: 1.15rem; max-width: 46ch; }
@@ -17,7 +18,7 @@
 .lp-slip li:last-child { padding-bottom: 0; }
 
 .lp-band { background: #1f4d25; color: #fff; padding: 56px 0; }
-.lp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.lp-two { display: grid; grid-template-columns: 1fr; gap: 48px; }
 .lp-two > div { display: flex; flex-direction: column; align-items: flex-start; }
 .lp-two h2 { font-size: 1.8rem; margin-bottom: 12px; }
 .lp-two ul { padding-left: 20px; margin-bottom: 24px; flex: 1; }
@@ -27,13 +28,9 @@
 .lp-foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 24px; padding-bottom: 24px; }
 .lp a:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
 
-@media (max-width: 760px) {
-  .lp-hero, .lp-two { grid-template-columns: 1fr; }
-  .lp-hero { padding-top: 32px; padding-bottom: 40px; }
-}
 
-/* Keep the navbar from covering content on phones */
-@media (max-width: 760px) { .navbar { position: static; } }
+
+
 
 .lp-hero { background: radial-gradient(circle at 85% 20%, #e3ecc4, transparent 45%); }
 .lp-sec { padding-top: 56px; padding-bottom: 8px; }
@@ -55,3 +52,8 @@
 .lp-faq summary { font-weight: 600; cursor: pointer; }
 .lp-faq p { margin-top: 8px; }
 .lp-cta { text-align: center; padding-bottom: 56px; }
+
+@media (min-width: 761px) {
+  .lp-hero { grid-template-columns: 1.3fr 1fr; padding-top: 64px; padding-bottom: 64px; }
+  .lp-two { grid-template-columns: 1fr 1fr; }
+}

@@ -40,7 +40,7 @@ export default function Landing() {
           </p>
           <div className="lp-actions">
             <Link className="btn btn-primary" to="/stores">Browse stores</Link>
-            <Link className="btn btn-primary" to="/register?role=store">Register your store</Link>
+            <Link className="btn btn-outline" to="/register?role=store">Register your store</Link>
           </div>
         </div>
 
@@ -56,10 +56,7 @@ export default function Landing() {
           </ol>
         </div>
       </section>
-      <section>
-      <div className="hiall" >hi all</div>
-      </section>
-
+	<div className="hiall">hi all</div>
       <section className="container lp-sec">
         <h2>What you can order</h2>
         <div className="lp-cats">
@@ -71,7 +68,7 @@ export default function Landing() {
           ))}
         </div>
       </section>
-      <div className="hiall">hia ll</div>
+      <div className="hiall">hi all</div>
 
       <section className="container lp-sec">
         <h2>Ordering takes three steps</h2>
@@ -84,8 +81,7 @@ export default function Landing() {
           ))}
         </ol>
       </section>
-      <div className="hiall">hi all</div>
-
+	<div className="hiall">hi all</div>
       <section className="container lp-sec">
         <h2>See prices and stock before you order</h2>
         <img className="lp-shot" src={productsShot} alt="A store's product list with prices and Add to cart buttons" />
@@ -113,8 +109,7 @@ export default function Landing() {
           </div>
         </div>
       </section>
-      <div className="hiall">hi all</div>
-
+	<div className="hiall">hi all</div>
       <section className="container lp-sec lp-faq">
         <h2>Common questions</h2>
         {faqs.map(([q, a]) => (
